@@ -1,6 +1,6 @@
 Setup
 -------
-Please use Python 3.x to run this program. Please install docker-py for Python 3 through your system.
+Please use Python 3.x to run this program. Install docker-py for Python 3 through your system.
 
 Usage
 -----
