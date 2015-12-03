@@ -35,6 +35,8 @@ cs-1570-a/
         grader.py
     buildout.cfg
     grader.yml
+    src/
+        here-be-snakes.txt
     var/
         here-be-dragons.txt
 ```
@@ -43,7 +45,7 @@ I know what you're thinking. "That is intuitive and requires no explanation." We
 
 ### Buildout Folders
 
-When buildout sets things up, it will drop executable binaries in the `bin/` folder, and it will store all of its required libraries (eggs) in `var/`. We can basically disregard `var/` completely. It is too scary in there. 
+When buildout sets things up, it will drop executable binaries in the `bin/` folder, and it will store all of its required libraries (eggs) in `var/`. We can basically disregard `var/` completely. It is too scary in there. `src/` will contain all the `grader` source modules, with `bin/grader.py` being the main interface and star of the show.
 
 `buildout.cfg` will only be modified when we need to change package versions and the like.
 
