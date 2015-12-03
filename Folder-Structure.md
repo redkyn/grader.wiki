@@ -11,7 +11,7 @@ cs-1570-a/
     assignments/
         assignment1/
             config/
-                assignment.cfg
+                assignment.yml
                 Dockerfile
                 grade-script/
                     grade.py
@@ -34,7 +34,7 @@ cs-1570-a/
     bin/
         grader.py
     buildout.cfg
-    grader.cfg
+    grader.yml
     var/
         here-be-dragons.txt
 ```
@@ -47,7 +47,7 @@ When buildout sets things up, it will drop executable binaries in the `bin/` fol
 
 `buildout.cfg` will only be modified when we need to change package versions and the like.
 
-### `grader.cfg`
+### `grader.yml`
 
 `grader` will have some default config file that specifies defaults for the course. Refer to [[ Grading Config Files ]] for more details.
 
@@ -59,7 +59,7 @@ Each assignment subfolder contains three folders: `config`, `results`, `submissi
 
 #### Config
 
-The config folder is, itself, a git repository. How bout that? It contains assignment-specific configuration (`assignment.cfg`) to help `grader` properly run docker containers for the given assignment. It also contains a `Dockerfile` which is used by `grader` to construct a docker image for the assignment. Scripts/programs that actually *grade* the assignment are included in `config/` as well. In the example above, `grade-script/grade.py` is the script to grade `assignment1`, but `assignment.cfg` can specify what actually needs to be run.
+The config folder is, itself, a git repository. How bout that? It contains assignment-specific configuration (`assignment.yml`) to help `grader` properly run docker containers for the given assignment. It also contains a `Dockerfile` which is used by `grader` to construct a docker image for the assignment. Scripts/programs that actually *grade* the assignment are included in `config/` as well. In the example above, `grade-script/grade.py` is the script to grade `assignment1`, but `assignment.yml` can specify what actually needs to be run.
 
 It would make sense for `Dockerfile` to `ADD` `grade-script/` to the image for `assignment1`, but that's up to the human grader to decide how they would like to handle things.
 
