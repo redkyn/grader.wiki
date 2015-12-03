@@ -24,3 +24,7 @@ This is an assignment-specific config file. Refer to [[ the folder structure pag
 * `use-latest-on-time-commit` : Set to true if you want to grade the latest commit that was submitted before the specified deadline.
 * `max-run-time` : Specify the longest wall time that is allowed when evaluating a submission
 * `grader-script` : Details how to run the grader script. More details on grading can be found on the [[ Automated Grading ]] page
+* `docker` : Some kind of nested dictionary for providing docker-specific configurations for running containers. Things like...
+    * Memory limits
+    * CPU limits
+    * Network limits / access restrictions
