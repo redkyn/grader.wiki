@@ -10,12 +10,12 @@ Initializing an assignment prepares a place in `grader`'s folder structure for a
 
 Create a blank assignment with simple [[ configuration | Grading Config Files ]] files:
 ```shell
-grader.py init new_assignment
+grader.py new new_assignment
 ```
 
 Create an assignment whose [[ configuration | Grading Config Files ]] is backed by a git repository
 ```shell
-grader.py init git@github.com.../new_assignment.git
+grader.py new git@github.com.../new_assignment.git
 ```
 
 ### Retrieving student assignments
