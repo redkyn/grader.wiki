@@ -4,7 +4,7 @@ The whole point of `grader` is to make the burden of grading easier on human gra
 
 Let's say a human grader (you, perhaps) is preparing to evaluate a new assignment. Their interaction with `grader` will be something like the following:
 
-### Initialize a new grader
+### Initialize a new course
 
 Sets up the grader by creating a `grader.yml` at the root of the grader directory.
 
