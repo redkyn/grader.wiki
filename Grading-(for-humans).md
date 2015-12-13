@@ -4,6 +4,14 @@ The whole point of `grader` is to make the burden of grading easier on human gra
 
 Let's say a human grader (you, perhaps) is preparing to evaluate a new assignment. Their interaction with `grader` will be something like the following:
 
+### Initialize a new grader
+
+Sets up the grader by creating a `grader.yml` at the root of the grader directory.
+
+```shell
+grader.py init course_name
+```
+
 ### Initialize a new assignment
 
 Initializing an assignment prepares a place in `grader`'s folder structure for a new assignment. Refer to the [[ page on `grader`'s folder structure | Folder-Structure ]] for details on how that is laid out. The main idea is that initializing a new assignment should prepare places for files relevant to a new assignment. This includes [[ configuration files | Grading-Config-Files ]] that specify how to grade assignments. There are a couple of different ways to initialize an assignment...
